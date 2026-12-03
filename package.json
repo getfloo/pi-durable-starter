@@ -1,0 +1,36 @@
+{
+  "name": "@getfloo/pi-durable-starter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Review and fix a repository in a resumable Pi Durable session on floo.",
+  "keywords": [
+    "pi-package",
+    "pi-durable",
+    "floo"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getfloo/pi-durable-starter.git"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/floo.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "review": "node src/cli.mjs start",
+    "resume": "node src/cli.mjs resume",
+    "stop": "node src/cli.mjs stop"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "floo-sandbox": "0.3.0"
+  },
+  "workspaces": [
+    "worker"
+  ],
+  "license": "MIT"
+}
